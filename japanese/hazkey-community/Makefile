@@ -1,5 +1,5 @@
 PORTNAME=	hazkey-community
-DISTVERSION=	0.2.54
+DISTVERSION=	0.2.55
 PORTREVISION=	0
 CATEGORIES=	japanese textproc
 MASTER_SITES=	https://kdeguchi.lsv.jp/download/:swiftpackages

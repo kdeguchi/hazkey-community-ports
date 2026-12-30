@@ -1,8 +1,8 @@
-TIMESTAMP = 1798354901
-SHA256 (hazkey-community-0.2.54-swift-packages.tar.gz) = c05af279fba6b9bf67a905230b5779d61a961d54ace64c20bda4e3ab27b7ce66
-SIZE (hazkey-community-0.2.54-swift-packages.tar.gz) = 275032601
-SHA256 (presire-hazkey-community-0.2.54-v0.2.54-community_GH0.tar.gz) = 9b619a8ffc5c66f5e065e3f2baff82936ae47a2050ce958ddc65d84a91c9f549
-SIZE (presire-hazkey-community-0.2.54-v0.2.54-community_GH0.tar.gz) = 26200671
+TIMESTAMP = 1798592971
+SHA256 (hazkey-community-0.2.55-swift-packages.tar.gz) = 0a4bac106d863d6551cd9d53a9c5c0d026a56462dfb6b28abaab79d0571dc98e
+SIZE (hazkey-community-0.2.55-swift-packages.tar.gz) = 275898701
+SHA256 (presire-hazkey-community-0.2.55-v0.2.55-community_GH0.tar.gz) = cc8872dc4b12d7e28780e88e75517463ef3df480933942c17597f14aa714545b
+SIZE (presire-hazkey-community-0.2.55-v0.2.55-community_GH0.tar.gz) = 26240167
 SHA256 (presire-hazkey-address-dictionary-000d837e040dfa00ddc2e0a0007e9b25f0818665_GH0.tar.gz) = 6b68777539fb8f39e1d010cce397ca4c9d01ba1d6df7111edad98918f31cce0d
 SIZE (presire-hazkey-address-dictionary-000d837e040dfa00ddc2e0a0007e9b25f0818665_GH0.tar.gz) = 2757895
 SHA256 (presire-hazkey-engineering-dictionary-0026dfd56692c26d2c46e7c5058c4d803972d420_GH0.tar.gz) = 702355f1d2d03d886d34469868e30f5cb0c8e0ba5e4e50617e3c393c909ef16f
